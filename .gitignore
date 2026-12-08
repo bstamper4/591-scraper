@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Staged user uploads (web URL-check) — contain the user's own listing CSV
+Output/.uploads/
+
+# Dev-team QA run logs (timestamps + heartbeats for hang diagnosis)
+logs/
+
+# Generated scan / URL-check output CSVs (per-run results and diff archives)
+Output/*.csv
+
+# Production tracker DB snapshots (local state, not source)
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Scan log (appended every run) and the URL-check input CSV (user data)
+scan_log.txt
+URL_check.csv
+
+# Last-run scanner options (written by app.py on every run)
+settings.json
+settings.json.tmp
+
+# Scraped runtime data and logs (local state, never publish)
+cache_*.json
+*.log
